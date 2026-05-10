@@ -1,0 +1,110 @@
+*/ =========== GLOBAL & CUSTOM STYLES ========== */
+* 
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-attachment: fixed;
+}
+
+/* Login card styling */
+.login-card {
+    border-radius: 32px !important;
+    backdrop-filter: blur(2px);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Title custom */
+.login-title {
+    background: linear-gradient(120deg, #2c3e50, #1e2a3a);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    letter-spacing: -0.3px;
+}
+
+/* Input fields custom */
+.form-control, .input-group-text {
+    background-color: #2a6db1;
+    border-color: #396cb0;
+    transition: all 0.2s;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+    border-color: #667eea;
+    background-color: #36364a;
+}
+
+/* Sign in button with gradient */
+.signin-btn {
+    background: linear-gradient(95deg, #2e7d32, #1b5e20);
+    border: none;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    transition: all 0.2s;
+}
+
+.signin-btn:hover {
+    background: linear-gradient(95deg, #1b5e20, #0f3d12);
+    transform: scale(0.98);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Result alert styling */
+.alert-message {
+    border-radius: 60px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem;
+    text-align: center;
+    animation: fadeSlideDown 0.25s ease-out;
+}
+
+@keyframes fadeSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Forgot & reference links */
+.forgot-link, .ref-link {
+    color: #313e51;
+    transition: color 0.2s;
+}
+
+.forgot-link:hover, .ref-link:hover {
+    color: #2c3e50;
+    text-decoration: underline !important;
+}
+
+/* details/summary custom style */
+details summary {
+    list-style: none;
+    transition: all 0.2s;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details[open] summary {
+    background-color: #e9ecef;
+    border-color: #6c757d !important;
+}
+
+/* small screens adjustments */
+@media (max-width: 480px) {
+    .card-body {
+        padding: 1.75rem !important;
+    }
+}
